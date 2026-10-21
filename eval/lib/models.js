@@ -18,6 +18,9 @@ export const MODELS = [
   // Gemini's cached-input price is not used: implicit cache hits are counted at the full price.
   { id: 'gemini-3.8-flash', transport: 'api', provider: 'gemini', model: 'gemini-3.8-flash', key: 'GEMINI_API_KEY', price: { in: 0.75, cached: 0.75, out: 3.75 } },
   { id: 'gemini-3.5-flash-lite', transport: 'api', provider: 'gemini', model: 'gemini-3.5-flash-lite', key: 'GEMINI_API_KEY', price: { in: 0.3, cached: 0.3, out: 2.5 } },
+  // The standard price (read 2026-10-21). The introductory $2 / $10 through 2026-11-30 bills
+  // less, so until then the cap errs high.
+  { id: 'gemini-4-argon', transport: 'api', provider: 'gemini', model: 'gemini-4-argon', key: 'GEMINI_API_KEY', price: { in: 4, cached: 4, out: 20 } },
   // Sonnet's prompt is written to the cache at 1.25 times the input price.
   { id: 'claude-cli-haiku', transport: 'claude-cli', via: 'claude -p', provider: 'anthropic', model: 'haiku', price: { in: 1.25, cached: 1.25, out: 5 } },
   { id: 'claude-cli-sonnet', transport: 'claude-cli', via: 'claude -p', provider: 'anthropic', model: 'sonnet', price: { in: 3.75, cached: 3.75, out: 15 } },

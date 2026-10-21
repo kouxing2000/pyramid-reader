@@ -1,0 +1,8953 @@
+{
+ "run": "2026-10-21",
+ "generated": "2026-10-21T17:16:56.977Z",
+ "pages": [
+  {
+   "id": "0aac70ada25a",
+   "kind": "analysis",
+   "url": "https://www.bbc.com/news/articles/c6gqdgg8w59xo",
+   "sha256": "b4f3e9b089d5867859d837a0af52ff54cf549f2385a478242a6ded794a0dcfcb",
+   "paragraphs": 46,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "1bdfb59992a9",
+   "kind": "analysis",
+   "url": "https://www.bbc.co.uk/news/articles/ckddvje77m2zo",
+   "sha256": "2f32e38c46e97c13968422b010d4252f4b7e96e3ccfe77b39cb1dde44a9a64a2",
+   "paragraphs": 16,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "652a46fcc885",
+   "kind": "analysis",
+   "url": "https://www.bbc.co.uk/news/articles/cjly4rv0q3l0o",
+   "sha256": "4221d5d66d4f06ebb13874337dd88f7f846f88c99a1d231bec0afe8d11807e3d",
+   "paragraphs": 42,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "07698e7c842c",
+   "kind": "analysis",
+   "url": "https://www.bbc.co.uk/news/articles/cw8d32vv4l7vo",
+   "sha256": "f563ebe7ac75d4b53e88a8dbcde194b34b1a20b640c75ceca9cd2219ebb270f3",
+   "paragraphs": 31,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "76a4a5f734a0",
+   "kind": "analysis",
+   "url": "https://www.bbc.co.uk/news/articles/cwp80l0my1x2o",
+   "sha256": "b20d370eeb5fc6cde2567aa2b658f55a7908373306f05b842ca2cc10ae0e67fe",
+   "paragraphs": 56,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "2d103bafa2df",
+   "kind": "analysis",
+   "url": "https://www.bbc.co.uk/news/articles/c8xkvzlz0x4o",
+   "sha256": "223fd887637d1a279aaf3de323b5ecc21014f95d41a0bb25b0736996dca454e6",
+   "paragraphs": 30,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "d86c256fa093",
+   "kind": "analysis",
+   "url": "https://www.bbc.co.uk/news/articles/c20917w25n4o",
+   "sha256": "5b0d3ab46ae51c428cda38b1619b5f476fca38b9e56d52e4493957a65258b743",
+   "paragraphs": 61,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "108cba0aa24d",
+   "kind": "analysis",
+   "url": "https://www.bbc.co.uk/news/articles/cmy4zqgk97wlo",
+   "sha256": "f1f9fca8d69f73a85816479a0acbc06b8ab4cc897fa1b8e4573e666b6369aa74",
+   "paragraphs": 40,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "85dca1bb596d",
+   "kind": "analysis",
+   "url": "https://www.bbc.co.uk/news/articles/cry8zwwq21pxo",
+   "sha256": "c42d7aa8689329606f3518e20c18e40ea242d2ad05a26c08887da01d677305e3",
+   "paragraphs": 37,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "60016d11a35f",
+   "kind": "analysis",
+   "url": "https://www.bbc.co.uk/news/articles/c8r4v7n6py97o",
+   "sha256": "d252374fdf15e0b1295332177ce4635fde63eee0943bea16a5ebdf61421b6966",
+   "paragraphs": 48,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "e0ccd97fb99c",
+   "kind": "analysis",
+   "url": "https://www.bbc.co.uk/news/articles/cq62j13gnyrko",
+   "sha256": "f62496d6680e8abcff8fbb01b47693396a67a8f8f1f83c6e9fd1dfc32b550d0d",
+   "paragraphs": 22,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "c71e3e547b0e",
+   "kind": "analysis",
+   "url": "https://theconversation.com/mosque-attack-highlights-evolving-extremism-landscape-that-has-brought-pakistan-afghanistan-ties-to-crisis-point-292416",
+   "sha256": "6424ce8a843e1afecce4f0f6543ba568be1a2be9a50c83cb1afd4d6ee9402df1",
+   "paragraphs": 31,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "192174f01029",
+   "kind": "analysis",
+   "url": "https://theconversation.com/how-the-us-gave-up-its-edge-to-china-in-processing-vital-rare-earth-minerals-and-what-thats-costing-292631",
+   "sha256": "2c642f7eb3f034279555c10672f332753fd5578d8ebeb6e2e5ee5d5da2a43421",
+   "paragraphs": 28,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "3cf197dc4122",
+   "kind": "analysis",
+   "url": "https://theconversation.com/why-ai-has-trouble-predicting-the-fury-of-hurricane-intensity-287281",
+   "sha256": "d3dfd0cf99bfef273335bc167724ef384a3083b97fef784e4fc35d11dc16a5d2",
+   "paragraphs": 26,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "657aa651aedc",
+   "kind": "analysis",
+   "url": "https://theconversation.com/epa-says-repealing-power-plant-emissions-rules-will-save-billions-but-its-estimate-leaves-out-health-and-climate-costs-292051",
+   "sha256": "f4681336da18899ed304cfff885cdf12025d1615cf7b336e5362073e7c4733d6",
+   "paragraphs": 27,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "8ea0abe7962f",
+   "kind": "analysis",
+   "url": "https://theconversation.com/three-ts-will-dominate-trump-xi-summit-but-expect-little-movement-on-trade-less-on-taiwan-and-who-knows-on-tech-291819",
+   "sha256": "d8f85cb6eb2e093afe1bd315f5c4a7c3c37a37fb79da88050f53e6f2a0ce95b1",
+   "paragraphs": 28,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "d4766503741e",
+   "kind": "analysis",
+   "url": "https://theconversation.com/no-cheery-time-for-election-pollsters-in-run-up-to-us-midterms-289772",
+   "sha256": "2611ca863688e7b6be92847e29fb4549b979a9b6cd0ebf844a904feae57d684c",
+   "paragraphs": 30,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "1f1fd2131d7a",
+   "kind": "analysis",
+   "url": "https://theconversation.com/russia-ukraine-war-is-accelerating-the-dangerous-race-toward-fully-autonomous-drones-290877",
+   "sha256": "7685f8569d4367ab81befca4de0d6f96648a8375addc4aceef3bc01ad97aa14e",
+   "paragraphs": 25,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "ea1b4b5092bf",
+   "kind": "analysis",
+   "url": "https://theconversation.com/noise-pollution-is-a-serious-but-often-forgotten-public-health-problem-290223",
+   "sha256": "fcad878327717e9629b669e54633532c0fb4f76c2d6dcded0d9ff584fdef8061",
+   "paragraphs": 21,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "113161bbba31",
+   "kind": "analysis",
+   "url": "https://theconversation.com/as-cities-prepare-for-2026s-super-el-nino-some-crucial-blind-spots-cant-be-ignored-290787",
+   "sha256": "d1706c9db80e2ab5cb987956f6eb7af92b196fdd3d233c5132e4fd96f9f55496",
+   "paragraphs": 28,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "f90b3c6aa43a",
+   "kind": "analysis",
+   "url": "https://theconversation.com/the-higher-your-body-fat-percentage-the-less-accurate-your-smartwatch-is-at-measuring-calories-you-burn-when-exercising-new-study-291632",
+   "sha256": "ae9d4fdf41338c529b37356d886f7d8d0a5f6c8a87f7127c43f737a5baa7dd12",
+   "paragraphs": 28,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "baf6e140086c",
+   "kind": "analysis",
+   "url": "https://theconversation.com/fiber-is-both-diet-fad-and-fixture-for-good-health-a-doctor-explains-why-there-is-no-one-size-fits-all-way-to-increase-your-intake-290023",
+   "sha256": "d2f380625990929d83dbb77fc05bd48795590105f7f897efebc06fcf6c26df62",
+   "paragraphs": 26,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "25bf51964697",
+   "kind": "analysis",
+   "url": "https://theconversation.com/the-sat-has-changed-since-it-debuted-100-years-ago-but-questions-remain-about-its-relevance-287551",
+   "sha256": "c3008b3d3faa68511a1ba2d3bfca3eaa5ff934f5543e44292ec30a0dec6cc610",
+   "paragraphs": 38,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "59da3a9aed31",
+   "kind": "analysis",
+   "url": "https://www.npr.org/2026/09/24/nx-s1-5968605/education-department-dismantling-how-its-going",
+   "sha256": "effd4f3ce5f8e0c92c36a721e13c8e446bad174cdaf5e8996f12d9fc9eeb6539",
+   "paragraphs": 53,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "8324c24fac73",
+   "kind": "analysis",
+   "url": "https://www.npr.org/2026/09/24/nx-s1-5931971/trump-nih-science-funding-disruptions-charts",
+   "sha256": "d0d3774e99e98d5b847dd1d351e497c53e854b1971aad7b689616a39a54906f8",
+   "paragraphs": 39,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "533d0d5ac8d5",
+   "kind": "analysis",
+   "url": "https://www.npr.org/2026/09/24/nx-s1-5978861/conflict-ethiopia-tigray",
+   "sha256": "831a9eae315236ff619fa8c1ddcafd2786dd50a69f07cff6d8bffb44417755bf",
+   "paragraphs": 21,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "9ef38e05b554",
+   "kind": "analysis",
+   "url": "https://www.npr.org/2026/09/24/g-s1-144835/openai-breach-australia",
+   "sha256": "74d5195d3e25f08961d413eb52ad50ca303bd013574bf07c743d3f1668b82542",
+   "paragraphs": 24,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "ecdf6446689a",
+   "kind": "analysis",
+   "url": "https://www.aljazeera.com/news/2026/9/24/china-vs-us-who-is-winning-the-ai-race-in-four-charts",
+   "sha256": "cdb3830c8b93361483a88618129ab265b65d6d039ef7a2e90695258a4eee11c0",
+   "paragraphs": 25,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "f5b5a0acff72",
+   "kind": "analysis",
+   "url": "https://www.aljazeera.com/news/2026/9/24/trump-xi-summit-whats-on-the-agenda-why-it-matters",
+   "sha256": "13385ffb46a74404a27028d99bdac259fa6c37e042b27d5bb87a1f6ead73f6b4",
+   "paragraphs": 29,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "71e1674702aa",
+   "kind": "analysis",
+   "url": "https://www.aljazeera.com/economy/2026/9/24/trump-and-xi-summit-may-just-be-a-horse-and-pony-show-experts-say",
+   "sha256": "216d498b0f5c438fe4a8aa9067171bf9eeaff9edd2c70ed2514f1c15be3369a9",
+   "paragraphs": 27,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "3e772b3a1bb0",
+   "kind": "analysis",
+   "url": "https://www.quantamagazine.org/biology-might-not-be-quantum-but-its-math-is-quantumlike-20260923/",
+   "sha256": "ea5620426d3b490c0101b4d1d130543c6a4fa1a0c4a4090e146222b0c6573430",
+   "paragraphs": 43,
+   "skipped": {
+    "hidden": 1,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "a5c312154421",
+   "kind": "analysis",
+   "url": "https://www.quantamagazine.org/how-virus-like-jumping-genes-became-our-partners-in-evolution-20260921/",
+   "sha256": "ad1c0369e7ebac558df05b4f53894c11229af119600063ebc29c72e1ef18a7ea",
+   "paragraphs": 26,
+   "skipped": {
+    "hidden": 1,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "520246ce54c2",
+   "kind": "analysis",
+   "url": "https://arstechnica.com/tech-policy/2026/09/china-silent-as-us-touts-plan-for-ai-safety-alerts-that-omits-tech-experts/",
+   "sha256": "f146ce4292437b4adf006a8f9fcf6cf2319f379450f511f24a57bab4e3c8a7a4",
+   "paragraphs": 43,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "e23bfe84a7cb",
+   "kind": "analysis",
+   "url": "https://arstechnica.com/science/2026/09/small-undersea-volcanoes-may-unleash-outsized-tsunamis/",
+   "sha256": "62a66e294be478153e08e3377552753181c0eb6a6f9d2a1d8b5579e4f1c777cf",
+   "paragraphs": 23,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "9b5eb49e1849",
+   "kind": "analysis",
+   "url": "https://arstechnica.com/space/2026/09/there-are-now-17000-satellites-in-orbit-and-growing-should-we-be-concerned/",
+   "sha256": "ee7b41d231c1ddfba1fe95d31163c4b40cf2b0ab681b5d622df08a5ea09279e1",
+   "paragraphs": 33,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "19d36e0be374",
+   "kind": "analysis",
+   "url": "https://arstechnica.com/science/2026/09/contrary-to-some-reports-you-dont-have-two-brains/",
+   "sha256": "b61189b260f9942c5ecce6f738c6fd711db0932658775e6df693dc3334d99921",
+   "paragraphs": 23,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "e55df937d2ef",
+   "kind": "analysis",
+   "url": "https://arstechnica.com/reviews/2026/09/how-the-us-handed-china-control-of-the-rare-earth-supply-chain/",
+   "sha256": "1f4a71f76afbf8c28c5ebfdb7146f5dca78d9b3dcd7bd5302c90c1792e08f03e",
+   "paragraphs": 31,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "a2708d97c646",
+   "kind": "analysis",
+   "url": "https://www.theguardian.com/us-news/2026/sep/21/africa-healthcare-aid-program-withdrawl",
+   "sha256": "510739bed45f90081738f10f7326d23b4e8a496f3fae9a30b7116f2e2f8d35a9",
+   "paragraphs": 17,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "ac99cea0d97b",
+   "kind": "analysis",
+   "url": "https://www.theguardian.com/technology/2026/sep/24/nick-clegg-plays-down-fears-godlike-ai-could-exterminate-humanity",
+   "sha256": "e37cbd66d404bcf04d910743bd4e6417628b6d1bd55116a9fb7df00a02bda78c",
+   "paragraphs": 14,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "beb273966e76",
+   "kind": "analysis",
+   "url": "https://www.theguardian.com/politics/2026/sep/24/tactical-voting-uk-election-reform-fourth-place-poll",
+   "sha256": "5c04f24fb63797babc8f2d9c44e346c5bd132244a3cd06c7da65e29495a3ffde",
+   "paragraphs": 27,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "ec84f9839dfc",
+   "kind": "analysis",
+   "url": "https://www.theguardian.com/politics/2026/sep/24/uk-losing-billions-in-eu-trade-due-to-mismatched-product-rules",
+   "sha256": "9872629e9ca46e1139d92b5de3757ebba58b8492d2da3e38c79c6fbcfbd23cca",
+   "paragraphs": 18,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "6e9585863f28",
+   "kind": "analysis",
+   "url": "https://www.theguardian.com/world/2026/sep/24/israel-water-shortages-destruction-gaza-treatment-plants-pollution-sanitation-crisis",
+   "sha256": "4e8f9ab42ecd99711d34ce3c5f87cb5d73dd8243a7d88d589bee0aad0fc01e47",
+   "paragraphs": 25,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "a664950dee1c",
+   "kind": "analysis",
+   "url": "https://www.theguardian.com/business/2026/sep/24/eu-sales-chinese-hybrid-cars-rocket",
+   "sha256": "1cea19b7c43c473f8fde76a8e8f5f1e37a09e45643c2571f9540f08d27cc791e",
+   "paragraphs": 19,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "f9f35efe08c8",
+   "kind": "reference",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/malaria",
+   "sha256": "e4b11e9091de89e94f0bbd622a6e39683f02f25ab81438741c5ffff03294918e",
+   "paragraphs": 42,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "689ded5651e8",
+   "kind": "reference",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+   "sha256": "be4b3f1fbdba28298b07620ddf6fc18a630104ff9a29f1616fd8f0f92176c2f8",
+   "paragraphs": 40,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "b069c3922b5d",
+   "kind": "reference",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance",
+   "sha256": "9c198a9758ac5d0306a4b61927b1f360278606ec56354894fb2618bd1a94bd1d",
+   "paragraphs": 27,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "279790480af0",
+   "kind": "reference",
+   "url": "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/",
+   "sha256": "e2e2538c7cad3d884ce1b368d892ea91ea1979cb321c713b6eca4ff8d7e0397f",
+   "paragraphs": 28,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "2e483cab0200",
+   "kind": "reference",
+   "url": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/",
+   "sha256": "a01024f9801d5a040b87e36cdcd81d4ea286805cb288a7dce36e772ca3c39009",
+   "paragraphs": 27,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "96a0c0d2abcf",
+   "kind": "reference",
+   "url": "https://science.nasa.gov/universe/dark-matter-dark-energy/",
+   "sha256": "a2bd469812e23b1069b20e474364f0cf4938f50c83f11f32cfaded1695badec9",
+   "paragraphs": 35,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "5fa56dff45eb",
+   "kind": "reference",
+   "url": "https://www.nhs.uk/conditions/migraine/",
+   "sha256": "7ac192d9dd10199a6feea2bfc7d66723bf9ae29597ba871fc04e562459b04df2",
+   "paragraphs": 40,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "4a1b57bfe9b2",
+   "kind": "reference",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+   "sha256": "146f10da930c7cc413499fd80005c94c4afeefd8ee3c351cdb91749342937dd6",
+   "paragraphs": 152,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "f223e118e55a",
+   "kind": "reference",
+   "url": "https://en.wikipedia.org/w/index.php?title=Mpemba_effect&oldid=1376233822",
+   "sha256": "636b01a7966cb274e6bdb9e2a548f8a2c8279075c9f80fb24bc850c63594d623",
+   "paragraphs": 27,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "e141765bfad8",
+   "kind": "reference",
+   "url": "https://en.wikipedia.org/w/index.php?title=Wow%21_signal&oldid=1375427027",
+   "sha256": "4652c139e1458e2a870e215a9ca4d1a4cce728b3e2831c64144f4b57d3adc3f5",
+   "paragraphs": 29,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "d7efeb49eed5",
+   "kind": "reference",
+   "url": "https://en.wikipedia.org/w/index.php?title=Carrington_Event&oldid=1373617252",
+   "sha256": "314ac7a8734439db58c6a05383cd14923a257afb504be7277497b0c22755fd36",
+   "paragraphs": 27,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "631c90f94777",
+   "kind": "reference",
+   "url": "https://en.wikipedia.org/w/index.php?title=Bog_body&oldid=1373812973",
+   "sha256": "2dc5d96d8954649846d5bdd5a91a772caf4734c1be0f05fe60ee4e00b8863231",
+   "paragraphs": 42,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "456fca900570",
+   "kind": "reference",
+   "url": "https://en.wikipedia.org/w/index.php?title=Dunning%E2%80%93Kruger_effect&oldid=1375056388",
+   "sha256": "1d6e672c811ee3faaf8bcb68d6beaa2044be409624eb067cd1d142626182af82",
+   "paragraphs": 30,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "4e427a10f1f1",
+   "kind": "reference",
+   "url": "https://en.wikipedia.org/w/index.php?title=Year_Without_a_Summer&oldid=1375210666",
+   "sha256": "50737eaa67f54a66243b7bcccfd86a6e7a6c1f3d96b7d887606b8c7706dbc1ff",
+   "paragraphs": 39,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "b7fcc548151f",
+   "kind": "reference",
+   "url": "https://en.wikipedia.org/w/index.php?title=Kensington_Runestone&oldid=1365631547",
+   "sha256": "2ce5c49496983505bde597c583ae580e9e71ea82848b7631f3ad89669c510c68",
+   "paragraphs": 35,
+   "skipped": {
+    "hidden": 1,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "164d082509b5",
+   "kind": "reference",
+   "url": "https://en.wikipedia.org/w/index.php?title=Piltdown_Man&oldid=1374042281",
+   "sha256": "5ecae66d3868743e6b9092bc2c5915439e6b0b82de0ccefb6da70dcd90d6b0be",
+   "paragraphs": 32,
+   "skipped": {
+    "hidden": 1,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "7a2ce50c9630",
+   "kind": "reference",
+   "url": "https://en.wikipedia.org/w/index.php?title=Tulip_mania&oldid=1360651146",
+   "sha256": "e565256ad02965287da286f55a2aa7d7d40d3229edaec529b8acd808e92280ed",
+   "paragraphs": 42,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "8332617b852f",
+   "kind": "reference",
+   "url": "https://en.wikipedia.org/w/index.php?title=Coelacanth&oldid=1374630749",
+   "sha256": "9782a752ea23f8372f80781093efbad07446233302318b242d514f4bdfba46ea",
+   "paragraphs": 28,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "66e1c9fb85df",
+   "kind": "reference",
+   "url": "https://en.wikipedia.org/w/index.php?title=Nazca_lines&oldid=1374744506",
+   "sha256": "1f57fa20a73814b147ba435eda3ce17f753ec53a6c6ef3834ac55d00f9db6510",
+   "paragraphs": 47,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "cbef9f44e996",
+   "kind": "reference",
+   "url": "https://en.wikipedia.org/w/index.php?title=Indus_script&oldid=1374777439",
+   "sha256": "ff721ee6ca69e129e88ce3b06b4556a6451949266d4f6cb78d2e937a0261d8d3",
+   "paragraphs": 31,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "6c1be7c70e89",
+   "kind": "reference",
+   "url": "https://en.wikipedia.org/w/index.php?title=Placebo&oldid=1376281766",
+   "sha256": "009863d41e6db54c25b4660cbae581de3a793304bedd1005bbb30a8ab74218ba",
+   "paragraphs": 52,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "e81d75eb9176",
+   "kind": "reference",
+   "url": "https://en.wikipedia.org/w/index.php?title=Tunguska_event&oldid=1375747308",
+   "sha256": "07517801bc7338e8b8d7256d6298ca183c323956929ebc358d7c0503f8002879",
+   "paragraphs": 59,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "7e2409d0186b",
+   "kind": "reference",
+   "url": "https://en.wikipedia.org/w/index.php?title=Baghdad_Battery&oldid=1376005287",
+   "sha256": "cfc3633e3ae644bb7cd1d1fa0c5a21816b7c3d18e4571709863d463ffdeadc6d",
+   "paragraphs": 31,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "796372b84faf",
+   "kind": "reference",
+   "url": "https://en.wikipedia.org/w/index.php?title=Homo_floresiensis&oldid=1375976871",
+   "sha256": "aa55d03bf44fbc36110d95098b76e0a0e3808b08cf6fa9415a6d1e9cedf9d3ac",
+   "paragraphs": 46,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "c9d9ddb0e094",
+   "kind": "narrative",
+   "url": "https://en.wikipedia.org/w/index.php?title=Mary_Mallon&oldid=1376401637",
+   "sha256": "6a45e5ffa7f77da06019939c67b743b42a5dd117c2003e7ff6a27e6f652cb6cc",
+   "paragraphs": 35,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "33f02ffca780",
+   "kind": "narrative",
+   "url": "https://en.wikipedia.org/w/index.php?title=Dancing_plague_of_1518&oldid=1369894564",
+   "sha256": "5d64fc2d8d6cb66707d96305e8e5ba560d38b417234a9df42b5eae36f0067053",
+   "paragraphs": 18,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "158afdc2a5c8",
+   "kind": "narrative",
+   "url": "https://en.wikipedia.org/w/index.php?title=Great_Molasses_Flood&oldid=1375476005",
+   "sha256": "5e56fbb1ea69c6deb9e46dfa90b760fc131911a7d33c31709742cab0a89fccf7",
+   "paragraphs": 23,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "92629dadde24",
+   "kind": "narrative",
+   "url": "https://en.wikipedia.org/w/index.php?title=Radium_Girls&oldid=1376349397",
+   "sha256": "645d3bea06bb95c2885e57ec6c61dc21e21e4efa445b2ee2665d51b9cff4b761",
+   "paragraphs": 28,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "21ffdbbeeed9",
+   "kind": "narrative",
+   "url": "https://en.wikipedia.org/w/index.php?title=Ignaz_Semmelweis&oldid=1374734853",
+   "sha256": "70a7313b5e5f77b2bf476d81bd4b71a3bc1e8eb1743c5b3371e6633f47b91fd1",
+   "paragraphs": 54,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "85325a44fcde",
+   "kind": "narrative",
+   "url": "https://en.wikipedia.org/w/index.php?title=Dyatlov_Pass_incident&oldid=1372642989",
+   "sha256": "1c06196102eb98c4612725e50aa2a0836a918cb92fed3857be68624aac64f256",
+   "paragraphs": 47,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "fedc17d74b80",
+   "kind": "narrative",
+   "url": "https://www.theguardian.com/news/2026/sep/17/faster-louder-brighter-how-the-attention-economy-overwhelmed-childrens-tv",
+   "sha256": "de35dad7496a4b4066b2ea20b1fe4eb1546b18f2fcfc5aced2ea6dd19dc5436a",
+   "paragraphs": 27,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "95fdea942ffb",
+   "kind": "narrative",
+   "url": "https://www.theguardian.com/news/ng-interactive/2026/aug/27/the-flat-pack-skyscraper-how-wood-can-shape-the-cities-of-the-future",
+   "sha256": "c47c649e0b556a9c29721f32d19a8dd295fef87aaba4836530df919c95f6f8da",
+   "paragraphs": 45,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "01dc9dfb64ea",
+   "kind": "narrative",
+   "url": "https://publicdomainreview.org/essay/gratacap-curator-in-lost-worlds",
+   "sha256": "75b3c63a80a23e7d81bf19fbd532480e2fe18eefb5ca2996c75005bf699b9588",
+   "paragraphs": 56,
+   "skipped": {
+    "hidden": 1,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "df7b12dbd635",
+   "kind": "narrative",
+   "url": "https://publicdomainreview.org/essay/the-great-majority",
+   "sha256": "b7a805e44d0e0cc468b71c5598d98292495559c3430c20a12f1b7e22b2572399",
+   "paragraphs": 83,
+   "skipped": {
+    "hidden": 1,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "56e86f3e346f",
+   "kind": "narrative",
+   "url": "https://publicdomainreview.org/essay/fear-and-fragility-the-glass-delusion-and-its-history",
+   "sha256": "2ccebd74e752483e5dd7ee121431c4c05c9e79d58a94624505f6186d16f071e2",
+   "paragraphs": 83,
+   "skipped": {
+    "hidden": 1,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "1cac7966e550",
+   "kind": "narrative",
+   "url": "https://theconversation.com/annie-dillard-brought-poetry-into-prose-pioneering-a-mystical-form-of-creative-nonfiction-that-critics-both-admired-and-misunderstood-290676",
+   "sha256": "9079cd6e39f0ea0275d8f1a56d80892144345c3c90ffccca4846b602dbdf7317",
+   "paragraphs": 19,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "4b1602d41d39",
+   "kind": "narrative",
+   "url": "https://theconversation.com/how-red-went-from-the-color-of-revolution-to-the-color-of-republicans-in-us-politics-291823",
+   "sha256": "6e239ff0e2de08a2db6f478277237834c472eaa0930d4ad27eb5abc067dfd13e",
+   "paragraphs": 29,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  },
+  {
+   "id": "9ea4483d723d",
+   "kind": "narrative",
+   "url": "https://theconversation.com/what-happened-at-the-end-of-the-revolutionary-war-heres-how-americans-set-up-a-brand-new-country-once-the-fighting-ended-286595",
+   "sha256": "54dbdc6cc1aef2bd455217def188b856af9044dd3919cc7a41f273aaf69a3622",
+   "paragraphs": 26,
+   "skipped": {
+    "hidden": 0,
+    "clipped": 0,
+    "covered": 0
+   }
+  }
+ ],
+ "skipped": [],
+ "spend": 1.920984,
+ "models": [
+  {
+   "model": "gemini-4-argon",
+   "provider": "gemini",
+   "via": null,
+   "resolvedModel": "gemini-4-argon",
+   "attempted": 81,
+   "built": 81,
+   "firstTry": 81,
+   "failures": [],
+   "evidence": {
+    "total": 642,
+    "anchored": 642,
+    "repaired": 0,
+    "unanchored": 0,
+    "derived": 0
+   },
+   "basis": {
+    "total": 402,
+    "anchored": 402,
+    "repaired": 0,
+    "unanchored": 0
+   },
+   "numberFlaggedNodes": 21,
+   "byKind": {
+    "narrative": {
+     "built": 14,
+     "evidence": 112,
+     "evidenceAnchored": 112
+    },
+    "analysis": {
+     "built": 43,
+     "evidence": 326,
+     "evidenceAnchored": 326
+    },
+    "reference": {
+     "built": 24,
+     "evidence": 204,
+     "evidenceAnchored": 204
+    }
+   },
+   "firstTryRate": 1,
+   "anchored": 1,
+   "basisAnchored": 1,
+   "seconds": {
+    "verdict": 5.1,
+    "verdictP90": 14.4,
+    "total": 18.5,
+    "totalP90": 27.8
+   },
+   "tokens": {
+    "input": 354162,
+    "output": 121266,
+    "perTreeInput": 4372,
+    "perTreeOutput": 1497
+   },
+   "costUsd": 1.921,
+   "costPerTreeUsd": 0.0237,
+   "costEstimated": false
+  }
+ ],
+ "common": {
+  "pages": 81,
+  "models": [
+   {
+    "model": "gemini-4-argon",
+    "provider": "gemini",
+    "via": null,
+    "resolvedModel": "gemini-4-argon",
+    "attempted": 81,
+    "built": 81,
+    "firstTry": 81,
+    "failures": [],
+    "evidence": {
+     "total": 642,
+     "anchored": 642,
+     "repaired": 0,
+     "unanchored": 0,
+     "derived": 0
+    },
+    "basis": {
+     "total": 402,
+     "anchored": 402,
+     "repaired": 0,
+     "unanchored": 0
+    },
+    "numberFlaggedNodes": 21,
+    "byKind": {
+     "narrative": {
+      "built": 14,
+      "evidence": 112,
+      "evidenceAnchored": 112
+     },
+     "analysis": {
+      "built": 43,
+      "evidence": 326,
+      "evidenceAnchored": 326
+     },
+     "reference": {
+      "built": 24,
+      "evidence": 204,
+      "evidenceAnchored": 204
+     }
+    },
+    "firstTryRate": 1,
+    "anchored": 1,
+    "basisAnchored": 1,
+    "seconds": {
+     "verdict": 5.1,
+     "verdictP90": 14.4,
+     "total": 18.5,
+     "totalP90": 27.8
+    },
+    "tokens": {
+     "input": 354162,
+     "output": 121266,
+     "perTreeInput": 4372,
+     "perTreeOutput": 1497
+    },
+    "costUsd": 1.921,
+    "costPerTreeUsd": 0.0237,
+    "costEstimated": false
+   }
+  ]
+ },
+ "nodes": [
+  {
+   "model": "gemini-4-argon",
+   "page": "01dc9dfb64ea",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "01dc9dfb64ea",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "01dc9dfb64ea",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "01dc9dfb64ea",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "01dc9dfb64ea",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "01dc9dfb64ea",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "01dc9dfb64ea",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "01dc9dfb64ea",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "01dc9dfb64ea",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "01dc9dfb64ea",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "01dc9dfb64ea",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "01dc9dfb64ea",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "01dc9dfb64ea",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "07698e7c842c",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "07698e7c842c",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "07698e7c842c",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "07698e7c842c",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "07698e7c842c",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "07698e7c842c",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "07698e7c842c",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "07698e7c842c",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "07698e7c842c",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "07698e7c842c",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "07698e7c842c",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "07698e7c842c",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "07698e7c842c",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "0aac70ada25a",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "0aac70ada25a",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "0aac70ada25a",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "0aac70ada25a",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "0aac70ada25a",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "0aac70ada25a",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "0aac70ada25a",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "0aac70ada25a",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "0aac70ada25a",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "0aac70ada25a",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "0aac70ada25a",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "0aac70ada25a",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "0aac70ada25a",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "0aac70ada25a",
+   "node": "b4",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "0aac70ada25a",
+   "node": "b4.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "0aac70ada25a",
+   "node": "b4.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "108cba0aa24d",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "108cba0aa24d",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "108cba0aa24d",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "108cba0aa24d",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "108cba0aa24d",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "108cba0aa24d",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "108cba0aa24d",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "108cba0aa24d",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "108cba0aa24d",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "108cba0aa24d",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "108cba0aa24d",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "108cba0aa24d",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "108cba0aa24d",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "113161bbba31",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "113161bbba31",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "113161bbba31",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "113161bbba31",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "113161bbba31",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "113161bbba31",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "113161bbba31",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "113161bbba31",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "113161bbba31",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "113161bbba31",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "158afdc2a5c8",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "158afdc2a5c8",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "158afdc2a5c8",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "158afdc2a5c8",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "158afdc2a5c8",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "158afdc2a5c8",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "158afdc2a5c8",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "158afdc2a5c8",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "158afdc2a5c8",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "158afdc2a5c8",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "158afdc2a5c8",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "158afdc2a5c8",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "158afdc2a5c8",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "164d082509b5",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "164d082509b5",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "164d082509b5",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "164d082509b5",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "164d082509b5",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "164d082509b5",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "164d082509b5",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "164d082509b5",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "164d082509b5",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "164d082509b5",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "164d082509b5",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "20",
+     "foundIn": 22
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "164d082509b5",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "164d082509b5",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "192174f01029",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "192174f01029",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "192174f01029",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "192174f01029",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "192174f01029",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "192174f01029",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "192174f01029",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "192174f01029",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "192174f01029",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "192174f01029",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "192174f01029",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "192174f01029",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "192174f01029",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "19d36e0be374",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "19d36e0be374",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "19d36e0be374",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "19d36e0be374",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "19d36e0be374",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "19d36e0be374",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "19d36e0be374",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "19d36e0be374",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "19d36e0be374",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "19d36e0be374",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "19d36e0be374",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "19d36e0be374",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "19d36e0be374",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1bdfb59992a9",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1bdfb59992a9",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1bdfb59992a9",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1bdfb59992a9",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1bdfb59992a9",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1bdfb59992a9",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1bdfb59992a9",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1bdfb59992a9",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1bdfb59992a9",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1bdfb59992a9",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1bdfb59992a9",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1bdfb59992a9",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1bdfb59992a9",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1cac7966e550",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1cac7966e550",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1cac7966e550",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1cac7966e550",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1cac7966e550",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1cac7966e550",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1cac7966e550",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1cac7966e550",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1cac7966e550",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1cac7966e550",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1f1fd2131d7a",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1f1fd2131d7a",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1f1fd2131d7a",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1f1fd2131d7a",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1f1fd2131d7a",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1f1fd2131d7a",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1f1fd2131d7a",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1f1fd2131d7a",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1f1fd2131d7a",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1f1fd2131d7a",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1f1fd2131d7a",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1f1fd2131d7a",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "1f1fd2131d7a",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "21ffdbbeeed9",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "21ffdbbeeed9",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "21ffdbbeeed9",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "21ffdbbeeed9",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "21ffdbbeeed9",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "1858",
+     "foundIn": null
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "21ffdbbeeed9",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "21ffdbbeeed9",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "21ffdbbeeed9",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "21ffdbbeeed9",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "21ffdbbeeed9",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "21ffdbbeeed9",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "21ffdbbeeed9",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "21ffdbbeeed9",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "21ffdbbeeed9",
+   "node": "b4",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "21ffdbbeeed9",
+   "node": "b4.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "21ffdbbeeed9",
+   "node": "b4.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "25bf51964697",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "25bf51964697",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "25bf51964697",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "25bf51964697",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "25bf51964697",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "25bf51964697",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "25bf51964697",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "25bf51964697",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "25bf51964697",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "25bf51964697",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "25bf51964697",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "25bf51964697",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "25bf51964697",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "279790480af0",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "279790480af0",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "279790480af0",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "279790480af0",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "279790480af0",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "279790480af0",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "279790480af0",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "279790480af0",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "279790480af0",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "279790480af0",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "279790480af0",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "279790480af0",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "279790480af0",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2d103bafa2df",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2d103bafa2df",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2d103bafa2df",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2d103bafa2df",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2d103bafa2df",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2d103bafa2df",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2d103bafa2df",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2d103bafa2df",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2d103bafa2df",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2d103bafa2df",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2d103bafa2df",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2d103bafa2df",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2d103bafa2df",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2e483cab0200",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2e483cab0200",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2e483cab0200",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2e483cab0200",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2e483cab0200",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2e483cab0200",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2e483cab0200",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2e483cab0200",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2e483cab0200",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2e483cab0200",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2e483cab0200",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2e483cab0200",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "2e483cab0200",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "33f02ffca780",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "33f02ffca780",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "33f02ffca780",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "33f02ffca780",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "33f02ffca780",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "33f02ffca780",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "33f02ffca780",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "33f02ffca780",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "33f02ffca780",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "33f02ffca780",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "33f02ffca780",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "21",
+     "foundIn": null
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "33f02ffca780",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "33f02ffca780",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3cf197dc4122",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3cf197dc4122",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3cf197dc4122",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3cf197dc4122",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3cf197dc4122",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3cf197dc4122",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3cf197dc4122",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3cf197dc4122",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3cf197dc4122",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3cf197dc4122",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3e772b3a1bb0",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3e772b3a1bb0",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3e772b3a1bb0",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3e772b3a1bb0",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3e772b3a1bb0",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3e772b3a1bb0",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3e772b3a1bb0",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3e772b3a1bb0",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3e772b3a1bb0",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "3e772b3a1bb0",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "456fca900570",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "456fca900570",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "456fca900570",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "456fca900570",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "456fca900570",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "1999",
+     "foundIn": 1
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "456fca900570",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "456fca900570",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "456fca900570",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "456fca900570",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "456fca900570",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "456fca900570",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "456fca900570",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "456fca900570",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4a1b57bfe9b2",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4a1b57bfe9b2",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4a1b57bfe9b2",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4a1b57bfe9b2",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4a1b57bfe9b2",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4a1b57bfe9b2",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4a1b57bfe9b2",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4a1b57bfe9b2",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4a1b57bfe9b2",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4a1b57bfe9b2",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4a1b57bfe9b2",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4a1b57bfe9b2",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4a1b57bfe9b2",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4b1602d41d39",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4b1602d41d39",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4b1602d41d39",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4b1602d41d39",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4b1602d41d39",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4b1602d41d39",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4b1602d41d39",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4b1602d41d39",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4b1602d41d39",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4b1602d41d39",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4b1602d41d39",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4b1602d41d39",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4b1602d41d39",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4e427a10f1f1",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4e427a10f1f1",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4e427a10f1f1",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4e427a10f1f1",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4e427a10f1f1",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4e427a10f1f1",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4e427a10f1f1",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4e427a10f1f1",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4e427a10f1f1",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4e427a10f1f1",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4e427a10f1f1",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4e427a10f1f1",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4e427a10f1f1",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4e427a10f1f1",
+   "node": "b4",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4e427a10f1f1",
+   "node": "b4.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "4e427a10f1f1",
+   "node": "b4.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "520246ce54c2",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "520246ce54c2",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "520246ce54c2",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "520246ce54c2",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "520246ce54c2",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "520246ce54c2",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "520246ce54c2",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "520246ce54c2",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "520246ce54c2",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "520246ce54c2",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "520246ce54c2",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "520246ce54c2",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "520246ce54c2",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "533d0d5ac8d5",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "533d0d5ac8d5",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "533d0d5ac8d5",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "533d0d5ac8d5",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "533d0d5ac8d5",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "533d0d5ac8d5",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "533d0d5ac8d5",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "533d0d5ac8d5",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "533d0d5ac8d5",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "533d0d5ac8d5",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "533d0d5ac8d5",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "533d0d5ac8d5",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "533d0d5ac8d5",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "56e86f3e346f",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "56e86f3e346f",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "56e86f3e346f",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "56e86f3e346f",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "56e86f3e346f",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "56e86f3e346f",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "56e86f3e346f",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "56e86f3e346f",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "56e86f3e346f",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "56e86f3e346f",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "56e86f3e346f",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "56e86f3e346f",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "56e86f3e346f",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "59da3a9aed31",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "59da3a9aed31",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "59da3a9aed31",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "59da3a9aed31",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "59da3a9aed31",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "59da3a9aed31",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "59da3a9aed31",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "59da3a9aed31",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "59da3a9aed31",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "59da3a9aed31",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "5fa56dff45eb",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "5fa56dff45eb",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "5fa56dff45eb",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "5fa56dff45eb",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "5fa56dff45eb",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "5fa56dff45eb",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "5fa56dff45eb",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "5fa56dff45eb",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "5fa56dff45eb",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "5fa56dff45eb",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "5fa56dff45eb",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "5fa56dff45eb",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "5fa56dff45eb",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "60016d11a35f",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "60016d11a35f",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "60016d11a35f",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "60016d11a35f",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "60016d11a35f",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "60016d11a35f",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "60016d11a35f",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "60016d11a35f",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "60016d11a35f",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "60016d11a35f",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "60016d11a35f",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "60016d11a35f",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "60016d11a35f",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "631c90f94777",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "631c90f94777",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "631c90f94777",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "631c90f94777",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "631c90f94777",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "631c90f94777",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "631c90f94777",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "631c90f94777",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "631c90f94777",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "631c90f94777",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "652a46fcc885",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "652a46fcc885",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "652a46fcc885",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "652a46fcc885",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "652a46fcc885",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "652a46fcc885",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "652a46fcc885",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "652a46fcc885",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "652a46fcc885",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "652a46fcc885",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "652a46fcc885",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "652a46fcc885",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "652a46fcc885",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "657aa651aedc",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "657aa651aedc",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "657aa651aedc",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "657aa651aedc",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "657aa651aedc",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "657aa651aedc",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "657aa651aedc",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "657aa651aedc",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "657aa651aedc",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "657aa651aedc",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "657aa651aedc",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "657aa651aedc",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "657aa651aedc",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "66e1c9fb85df",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "66e1c9fb85df",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "66e1c9fb85df",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "66e1c9fb85df",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "66e1c9fb85df",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "20",
+     "foundIn": 11
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "66e1c9fb85df",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "66e1c9fb85df",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "66e1c9fb85df",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "66e1c9fb85df",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "66e1c9fb85df",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "66e1c9fb85df",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "21",
+     "foundIn": 1
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "66e1c9fb85df",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "66e1c9fb85df",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "689ded5651e8",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "689ded5651e8",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "12,000",
+     "foundIn": null
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "689ded5651e8",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "689ded5651e8",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "689ded5651e8",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "689ded5651e8",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "689ded5651e8",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "689ded5651e8",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "689ded5651e8",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "689ded5651e8",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "689ded5651e8",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "689ded5651e8",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "689ded5651e8",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6c1be7c70e89",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6c1be7c70e89",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6c1be7c70e89",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6c1be7c70e89",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6c1be7c70e89",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6c1be7c70e89",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6c1be7c70e89",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6c1be7c70e89",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6c1be7c70e89",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6c1be7c70e89",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6c1be7c70e89",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6c1be7c70e89",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6c1be7c70e89",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6c1be7c70e89",
+   "node": "b4",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6c1be7c70e89",
+   "node": "b4.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6c1be7c70e89",
+   "node": "b4.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6e9585863f28",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6e9585863f28",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6e9585863f28",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6e9585863f28",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6e9585863f28",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6e9585863f28",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6e9585863f28",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6e9585863f28",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6e9585863f28",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6e9585863f28",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6e9585863f28",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6e9585863f28",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "6e9585863f28",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "71e1674702aa",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "71e1674702aa",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "71e1674702aa",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "71e1674702aa",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "71e1674702aa",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "71e1674702aa",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "71e1674702aa",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "71e1674702aa",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "71e1674702aa",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "71e1674702aa",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "76a4a5f734a0",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "76a4a5f734a0",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "76a4a5f734a0",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "76a4a5f734a0",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "76a4a5f734a0",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "76a4a5f734a0",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "76a4a5f734a0",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "76a4a5f734a0",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "76a4a5f734a0",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "76a4a5f734a0",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "76a4a5f734a0",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "76a4a5f734a0",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "76a4a5f734a0",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "76a4a5f734a0",
+   "node": "b4",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "76a4a5f734a0",
+   "node": "b4.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "76a4a5f734a0",
+   "node": "b4.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "796372b84faf",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "796372b84faf",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "796372b84faf",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "796372b84faf",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "796372b84faf",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "796372b84faf",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "796372b84faf",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "796372b84faf",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "796372b84faf",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "796372b84faf",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "796372b84faf",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "796372b84faf",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "796372b84faf",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "796372b84faf",
+   "node": "b4",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "796372b84faf",
+   "node": "b4.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "796372b84faf",
+   "node": "b4.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7a2ce50c9630",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7a2ce50c9630",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7a2ce50c9630",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7a2ce50c9630",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7a2ce50c9630",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7a2ce50c9630",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7a2ce50c9630",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7a2ce50c9630",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7a2ce50c9630",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7a2ce50c9630",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7a2ce50c9630",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7a2ce50c9630",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7a2ce50c9630",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7e2409d0186b",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7e2409d0186b",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7e2409d0186b",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7e2409d0186b",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7e2409d0186b",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7e2409d0186b",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7e2409d0186b",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7e2409d0186b",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7e2409d0186b",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7e2409d0186b",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7e2409d0186b",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7e2409d0186b",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "7e2409d0186b",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8324c24fac73",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8324c24fac73",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "40",
+     "foundIn": null
+    },
+    {
+     "type": "number",
+     "value": "41",
+     "foundIn": 10
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8324c24fac73",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8324c24fac73",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8324c24fac73",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8324c24fac73",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8324c24fac73",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8324c24fac73",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8324c24fac73",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8324c24fac73",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8324c24fac73",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8324c24fac73",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8324c24fac73",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8332617b852f",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "20",
+     "foundIn": 26
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8332617b852f",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8332617b852f",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8332617b852f",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8332617b852f",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8332617b852f",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8332617b852f",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8332617b852f",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8332617b852f",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8332617b852f",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8332617b852f",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8332617b852f",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8332617b852f",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8332617b852f",
+   "node": "b4",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8332617b852f",
+   "node": "b4.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8332617b852f",
+   "node": "b4.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85325a44fcde",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85325a44fcde",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "ten",
+     "foundIn": 6
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85325a44fcde",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85325a44fcde",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85325a44fcde",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85325a44fcde",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85325a44fcde",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85325a44fcde",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85325a44fcde",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85325a44fcde",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85325a44fcde",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85325a44fcde",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85325a44fcde",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85325a44fcde",
+   "node": "b4",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "1980",
+     "foundIn": 40
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85325a44fcde",
+   "node": "b4.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85325a44fcde",
+   "node": "b4.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85dca1bb596d",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85dca1bb596d",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85dca1bb596d",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85dca1bb596d",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85dca1bb596d",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85dca1bb596d",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85dca1bb596d",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85dca1bb596d",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85dca1bb596d",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85dca1bb596d",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85dca1bb596d",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85dca1bb596d",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "85dca1bb596d",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8ea0abe7962f",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8ea0abe7962f",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8ea0abe7962f",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8ea0abe7962f",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8ea0abe7962f",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8ea0abe7962f",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8ea0abe7962f",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8ea0abe7962f",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8ea0abe7962f",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8ea0abe7962f",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8ea0abe7962f",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8ea0abe7962f",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "8ea0abe7962f",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "92629dadde24",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "92629dadde24",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "92629dadde24",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "92629dadde24",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "92629dadde24",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "92629dadde24",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "92629dadde24",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "92629dadde24",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "92629dadde24",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "92629dadde24",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "92629dadde24",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "92629dadde24",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "92629dadde24",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "95fdea942ffb",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "95fdea942ffb",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "95fdea942ffb",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "95fdea942ffb",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "95fdea942ffb",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "95fdea942ffb",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "95fdea942ffb",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "95fdea942ffb",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "95fdea942ffb",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "95fdea942ffb",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "95fdea942ffb",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "10m",
+     "foundIn": null
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "95fdea942ffb",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "95fdea942ffb",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "96a0c0d2abcf",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "96a0c0d2abcf",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "96a0c0d2abcf",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "96a0c0d2abcf",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "96a0c0d2abcf",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "96a0c0d2abcf",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "96a0c0d2abcf",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "96a0c0d2abcf",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "96a0c0d2abcf",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "96a0c0d2abcf",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "96a0c0d2abcf",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "96a0c0d2abcf",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "96a0c0d2abcf",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "96a0c0d2abcf",
+   "node": "b4",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "96a0c0d2abcf",
+   "node": "b4.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "96a0c0d2abcf",
+   "node": "b4.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9b5eb49e1849",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9b5eb49e1849",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9b5eb49e1849",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9b5eb49e1849",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9b5eb49e1849",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9b5eb49e1849",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9b5eb49e1849",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9b5eb49e1849",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9b5eb49e1849",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9b5eb49e1849",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9b5eb49e1849",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9b5eb49e1849",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9b5eb49e1849",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ea4483d723d",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ea4483d723d",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ea4483d723d",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ea4483d723d",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ea4483d723d",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ea4483d723d",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ea4483d723d",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ea4483d723d",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ea4483d723d",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ea4483d723d",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ea4483d723d",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ea4483d723d",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ea4483d723d",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ef38e05b554",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ef38e05b554",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ef38e05b554",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ef38e05b554",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ef38e05b554",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ef38e05b554",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ef38e05b554",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ef38e05b554",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ef38e05b554",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ef38e05b554",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ef38e05b554",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ef38e05b554",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "9ef38e05b554",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a2708d97c646",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a2708d97c646",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a2708d97c646",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a2708d97c646",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a2708d97c646",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a2708d97c646",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a2708d97c646",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a2708d97c646",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a2708d97c646",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a2708d97c646",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a5c312154421",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a5c312154421",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a5c312154421",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a5c312154421",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a5c312154421",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a5c312154421",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a5c312154421",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a5c312154421",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a5c312154421",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a5c312154421",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a664950dee1c",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "2024",
+     "foundIn": 5
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a664950dee1c",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a664950dee1c",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a664950dee1c",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a664950dee1c",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a664950dee1c",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a664950dee1c",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a664950dee1c",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a664950dee1c",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "a664950dee1c",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ac99cea0d97b",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ac99cea0d97b",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ac99cea0d97b",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ac99cea0d97b",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ac99cea0d97b",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ac99cea0d97b",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ac99cea0d97b",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ac99cea0d97b",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ac99cea0d97b",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ac99cea0d97b",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b069c3922b5d",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b069c3922b5d",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b069c3922b5d",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b069c3922b5d",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b069c3922b5d",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b069c3922b5d",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b069c3922b5d",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b069c3922b5d",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b069c3922b5d",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b069c3922b5d",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b069c3922b5d",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b069c3922b5d",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b069c3922b5d",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b7fcc548151f",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b7fcc548151f",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b7fcc548151f",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b7fcc548151f",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b7fcc548151f",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b7fcc548151f",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b7fcc548151f",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b7fcc548151f",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b7fcc548151f",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b7fcc548151f",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b7fcc548151f",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b7fcc548151f",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "b7fcc548151f",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "baf6e140086c",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "baf6e140086c",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "baf6e140086c",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "baf6e140086c",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "baf6e140086c",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "baf6e140086c",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "baf6e140086c",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "baf6e140086c",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "baf6e140086c",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "baf6e140086c",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "baf6e140086c",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "baf6e140086c",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "baf6e140086c",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "baf6e140086c",
+   "node": "b4",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "baf6e140086c",
+   "node": "b4.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "baf6e140086c",
+   "node": "b4.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "beb273966e76",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "beb273966e76",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "beb273966e76",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "beb273966e76",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "beb273966e76",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "beb273966e76",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "beb273966e76",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "beb273966e76",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "beb273966e76",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "beb273966e76",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c71e3e547b0e",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c71e3e547b0e",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "18",
+     "foundIn": 1
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c71e3e547b0e",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c71e3e547b0e",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c71e3e547b0e",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c71e3e547b0e",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c71e3e547b0e",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c71e3e547b0e",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c71e3e547b0e",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c71e3e547b0e",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c9d9ddb0e094",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c9d9ddb0e094",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c9d9ddb0e094",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c9d9ddb0e094",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c9d9ddb0e094",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "1909",
+     "foundIn": 18
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c9d9ddb0e094",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c9d9ddb0e094",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c9d9ddb0e094",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c9d9ddb0e094",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c9d9ddb0e094",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c9d9ddb0e094",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c9d9ddb0e094",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "c9d9ddb0e094",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "cbef9f44e996",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "cbef9f44e996",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "cbef9f44e996",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "cbef9f44e996",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "cbef9f44e996",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "cbef9f44e996",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "cbef9f44e996",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "cbef9f44e996",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "cbef9f44e996",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "cbef9f44e996",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "cbef9f44e996",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "cbef9f44e996",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "cbef9f44e996",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d4766503741e",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d4766503741e",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "three",
+     "foundIn": null
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d4766503741e",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d4766503741e",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d4766503741e",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d4766503741e",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d4766503741e",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d4766503741e",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d4766503741e",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d4766503741e",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d4766503741e",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d4766503741e",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d4766503741e",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d7efeb49eed5",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d7efeb49eed5",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d7efeb49eed5",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d7efeb49eed5",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d7efeb49eed5",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d7efeb49eed5",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d7efeb49eed5",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d7efeb49eed5",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d7efeb49eed5",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d7efeb49eed5",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d7efeb49eed5",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d7efeb49eed5",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d7efeb49eed5",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d7efeb49eed5",
+   "node": "b4",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d7efeb49eed5",
+   "node": "b4.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d7efeb49eed5",
+   "node": "b4.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d86c256fa093",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d86c256fa093",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d86c256fa093",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d86c256fa093",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d86c256fa093",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d86c256fa093",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d86c256fa093",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d86c256fa093",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d86c256fa093",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d86c256fa093",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d86c256fa093",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d86c256fa093",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "d86c256fa093",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "df7b12dbd635",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "df7b12dbd635",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "df7b12dbd635",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "df7b12dbd635",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "df7b12dbd635",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "df7b12dbd635",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "df7b12dbd635",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "df7b12dbd635",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "df7b12dbd635",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "df7b12dbd635",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "df7b12dbd635",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "df7b12dbd635",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "df7b12dbd635",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e0ccd97fb99c",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e0ccd97fb99c",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e0ccd97fb99c",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e0ccd97fb99c",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e0ccd97fb99c",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e0ccd97fb99c",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e0ccd97fb99c",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e0ccd97fb99c",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e0ccd97fb99c",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e0ccd97fb99c",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e0ccd97fb99c",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e0ccd97fb99c",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e0ccd97fb99c",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e141765bfad8",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e141765bfad8",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e141765bfad8",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e141765bfad8",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e141765bfad8",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e141765bfad8",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e141765bfad8",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e141765bfad8",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e141765bfad8",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e141765bfad8",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e141765bfad8",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e141765bfad8",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e141765bfad8",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e141765bfad8",
+   "node": "b4",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e141765bfad8",
+   "node": "b4.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e141765bfad8",
+   "node": "b4.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e23bfe84a7cb",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e23bfe84a7cb",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e23bfe84a7cb",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e23bfe84a7cb",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e23bfe84a7cb",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e23bfe84a7cb",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e23bfe84a7cb",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e23bfe84a7cb",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e23bfe84a7cb",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e23bfe84a7cb",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e55df937d2ef",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e55df937d2ef",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e55df937d2ef",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e55df937d2ef",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e55df937d2ef",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e55df937d2ef",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e55df937d2ef",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e55df937d2ef",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e55df937d2ef",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e55df937d2ef",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e55df937d2ef",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e55df937d2ef",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e55df937d2ef",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e81d75eb9176",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e81d75eb9176",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e81d75eb9176",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e81d75eb9176",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e81d75eb9176",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "1920",
+     "foundIn": null
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e81d75eb9176",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e81d75eb9176",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e81d75eb9176",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e81d75eb9176",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e81d75eb9176",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e81d75eb9176",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "1,000",
+     "foundIn": 22
+    },
+    {
+     "type": "number",
+     "value": "1908",
+     "foundIn": 1
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e81d75eb9176",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "e81d75eb9176",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ea1b4b5092bf",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ea1b4b5092bf",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ea1b4b5092bf",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ea1b4b5092bf",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ea1b4b5092bf",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ea1b4b5092bf",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ea1b4b5092bf",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ea1b4b5092bf",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ea1b4b5092bf",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ea1b4b5092bf",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ea1b4b5092bf",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ea1b4b5092bf",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ea1b4b5092bf",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ec84f9839dfc",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ec84f9839dfc",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ec84f9839dfc",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ec84f9839dfc",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ec84f9839dfc",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ec84f9839dfc",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ec84f9839dfc",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ec84f9839dfc",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ec84f9839dfc",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ec84f9839dfc",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ec84f9839dfc",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ec84f9839dfc",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ec84f9839dfc",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ecdf6446689a",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ecdf6446689a",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ecdf6446689a",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ecdf6446689a",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ecdf6446689a",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "five",
+     "foundIn": null
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ecdf6446689a",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ecdf6446689a",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ecdf6446689a",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ecdf6446689a",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ecdf6446689a",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ecdf6446689a",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ecdf6446689a",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "ecdf6446689a",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f223e118e55a",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f223e118e55a",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f223e118e55a",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f223e118e55a",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f223e118e55a",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f223e118e55a",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f223e118e55a",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f223e118e55a",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f223e118e55a",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f223e118e55a",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f223e118e55a",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f223e118e55a",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f223e118e55a",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f5b5a0acff72",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f5b5a0acff72",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f5b5a0acff72",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f5b5a0acff72",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f5b5a0acff72",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f5b5a0acff72",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f5b5a0acff72",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f5b5a0acff72",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f5b5a0acff72",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f5b5a0acff72",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f5b5a0acff72",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f5b5a0acff72",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f5b5a0acff72",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f90b3c6aa43a",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f90b3c6aa43a",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "four",
+     "foundIn": 1
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f90b3c6aa43a",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f90b3c6aa43a",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f90b3c6aa43a",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f90b3c6aa43a",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f90b3c6aa43a",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f90b3c6aa43a",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f90b3c6aa43a",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f90b3c6aa43a",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f90b3c6aa43a",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f90b3c6aa43a",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f90b3c6aa43a",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f9f35efe08c8",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f9f35efe08c8",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f9f35efe08c8",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f9f35efe08c8",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f9f35efe08c8",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": [
+    {
+     "type": "number",
+     "value": "610,000",
+     "foundIn": null
+    }
+   ]
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f9f35efe08c8",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f9f35efe08c8",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f9f35efe08c8",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f9f35efe08c8",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f9f35efe08c8",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f9f35efe08c8",
+   "node": "b3",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f9f35efe08c8",
+   "node": "b3.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "f9f35efe08c8",
+   "node": "b3.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "fedc17d74b80",
+   "node": "verdict",
+   "type": "verdict",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "fedc17d74b80",
+   "node": "b0",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "fedc17d74b80",
+   "node": "b0.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "fedc17d74b80",
+   "node": "b0.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "fedc17d74b80",
+   "node": "b1",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "fedc17d74b80",
+   "node": "b1.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "fedc17d74b80",
+   "node": "b1.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "fedc17d74b80",
+   "node": "b2",
+   "type": "claim",
+   "anchor": "anchored",
+   "flags": []
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "fedc17d74b80",
+   "node": "b2.0",
+   "type": "evidence",
+   "anchor": "anchored"
+  },
+  {
+   "model": "gemini-4-argon",
+   "page": "fedc17d74b80",
+   "node": "b2.1",
+   "type": "evidence",
+   "anchor": "anchored"
+  }
+ ]
+}
