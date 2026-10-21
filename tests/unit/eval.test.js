@@ -11,7 +11,7 @@ import { claudeArgs, END, newState, readEvent } from '../../eval/lib/claude-cli.
 import { leaks, pageRuns } from '../../eval/lib/leak.js';
 import { attemptWorstCase, connect, cost, MAX_OUTPUT_TOKENS, MODELS, tokens } from '../../eval/lib/models.js';
 import { readPageList } from '../../eval/lib/pages.js';
-import { summaryMarkdown, testedRows } from '../../eval/lib/report.js';
+import { mergeTested, summaryMarkdown, testedRows } from '../../eval/lib/report.js';
 import { Budget, runOne } from '../../eval/lib/run.js';
 import { commonPages, scoreRun } from '../../eval/lib/score.js';
 import { ARTICLE_PAGE, ARTICLE_TREE, FLAWED_TREE } from '../fixtures/trees/article.js';
@@ -268,5 +268,21 @@ test('tested-models rows: every model with a tree built; claude -p rows by API n
   assert.deepEqual(rows, [
     { provider: 'openai', model: 'gpt-5.4-mini', anchored: 0.99, verdictSeconds: 1.2, totalSeconds: 5.1, pages: 40, measured: '2026-09-24' },
     { provider: 'anthropic', model: 'claude-sonnet-5', via: 'claude -p', anchored: 0.99, verdictSeconds: 1.2, totalSeconds: 5.1, pages: 40, measured: '2026-09-24' },
+  ]);
+});
+
+test('a run\'s tested rows replace only the models it measured; other runs\' rows stay', () => {
+  const row = (model, measured, over) => ({ provider: 'gemini', model, anchored: 1, verdictSeconds: 1, totalSeconds: 5, pages: 81, measured, ...over });
+  const existing = [
+    row('gemini-3.8-flash', '2026-09-24'),
+    row('gpt-5.5', '2026-09-24', { provider: 'openai' }),
+    row('claude-sonnet-5', '2026-09-24', { provider: 'anthropic', via: 'claude -p' }),
+  ];
+  const merged = mergeTested(existing, [
+    row('gemini-4-argon', '2026-10-21'),
+    row('gpt-5.5', '2026-10-21', { provider: 'openai' }),
+  ]);
+  assert.deepEqual(merged.map((r) => `${r.model} ${r.measured}`), [
+    'gemini-3.8-flash 2026-09-24', 'gemini-4-argon 2026-10-21', 'gpt-5.5 2026-10-21', 'claude-sonnet-5 2026-09-24',
   ]);
 });

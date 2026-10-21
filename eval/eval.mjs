@@ -12,7 +12,8 @@
 //   node eval/eval.mjs score [--run R]
 //     Offline: checks every stored tree again, and writes results.json and summary.md.
 //   node eval/eval.mjs tested [--run R]
-//     Writes a row for each model with a tree built into src/lib/tested-models.js.
+//     Writes a row for each model with a tree built into src/lib/tested-models.js. Rows from other
+//     runs stay; a model measured again takes its new row.
 //   node eval/eval.mjs check [--run R]
 //     Checks the run's committed files, and the tested-models table, for page text.
 //
@@ -26,9 +27,10 @@ import { fileURLToPath } from 'node:url';
 import { leaks, pageRuns } from './lib/leak.js';
 import { connect, MODELS } from './lib/models.js';
 import { KINDS, launchReader, readPage, readPageList } from './lib/pages.js';
-import { summaryMarkdown, testedRows } from './lib/report.js';
+import { mergeTested, summaryMarkdown, testedRows } from './lib/report.js';
 import { Budget, runOne, worstCase } from './lib/run.js';
 import { commonPages, scoreRun } from './lib/score.js';
+import { TESTED_MODELS } from '../src/lib/tested-models.js';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const PAGE_LIST = path.join(HERE, 'pages.txt');
@@ -316,7 +318,8 @@ function score() {
 function tested() {
   const results = readJson(path.join(DIR, 'results.json'), null);
   if (!results) throw new Error(`no results.json in ${DIR}: run score first`);
-  const rows = testedRows(results);
+  const fresh = testedRows(results);
+  const rows = mergeTested(TESTED_MODELS, fresh);
   const unbuilt = results.models.filter((m) => !m.built).map((m) => m.model);
   if (unbuilt.length) console.log(`not listed, no tree built: ${unbuilt.join(', ')}`);
   const src = fs.readFileSync(TESTED, 'utf8');
@@ -328,7 +331,7 @@ function tested() {
   const text = src.replace(at, literal);
   checkCommitted(loadPages(), { 'tested-models.js': text });
   writeAtomic(TESTED, text);
-  console.log(`${TESTED}: ${rows.length} rows`);
+  console.log(`${TESTED}: ${rows.length} rows, ${fresh.length} from ${run} and ${rows.length - fresh.length} kept from other runs`);
 }
 
 function check() {

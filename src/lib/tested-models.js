@@ -1,6 +1,6 @@
 // The models the eval (SPEC §8) has measured, shown in the settings' tested-models table (SPEC
-// §5.4). `node eval/eval.mjs tested` writes the rows from a run's results (eval/results/<run>/);
-// a model not listed still works, unmeasured.
+// §5.4). `node eval/eval.mjs tested` writes the rows from a run's results (eval/results/<run>/),
+// keeping the rows other runs wrote; a model not listed still works, unmeasured.
 //
 //   {provider: 'openai', model: 'gpt-5.4-mini',
 //    via: 'claude -p',     only when measured outside the extension's own transport

@@ -86,3 +86,15 @@ export function testedRows(results) {
     }))
     .sort((a, b) => Number(Boolean(a.via)) - Number(Boolean(b.via)));
 }
+
+/**
+ * The table after a run: each model the run measured takes its new row, and every other model
+ * keeps the row an earlier run gave it. Rows measured outside the extension's own transport come
+ * last; within each group, by model name.
+ */
+export function mergeTested(existing, rows) {
+  const key = (r) => `${r.provider}|${r.model}|${r.via ?? ''}`;
+  const fresh = new Set(rows.map(key));
+  return [...existing.filter((r) => !fresh.has(key(r))), ...rows]
+    .sort((a, b) => Number(Boolean(a.via)) - Number(Boolean(b.via)) || a.model.localeCompare(b.model));
+}
